@@ -20,9 +20,9 @@ At this time, I've managed to get just about everything I initially set out to d
 
 Installation can be done any of three ways:
 
-1. Download [setup.exe](https://github.com/sagefantasma/MGS2-Cheat-Trainer/blob/release/clickonce_releases/setup.exe) from my release directory, and install the app locally. This will allow you to _automatically check for and download any updates to the app that may come in the future_! It will automatically install to your `AppData/Local/Apps` folder for the currently logged-in user.
+1. Download [setup.exe](https://github.com/sagefantasma/MGS2-Cheat-Trainer/blob/main/clickonce_releases/setup.exe) from my release directory, and install the app locally. This will allow you to _automatically check for and download any updates to the app that may come in the future_! It will automatically install to your `AppData/Local/Apps` folder for the currently logged-in user.
 2. Clone this repository and build it locally.
-3. Download any of the [releases available here](https://github.com/sagefantasma/MGS2-Cheat-Trainer/tree/release/clickonce_releases/Application%20Files), remove all the `.deploy` extensions from all files that have it, and run it from there.
+3. Download any of the [releases available here](https://github.com/sagefantasma/MGS2-Cheat-Trainer/tree/main/clickonce_releases/Application%20Files), remove all the `.deploy` extensions from all files that have it, and run it from there.
 
 ***
 ## Connecting the Trainer to MGS2
