@@ -100,7 +100,7 @@ You can now do several different things:
 ## FAQ/Common Problems/Help
 Nobody else has used this yet, so no FAQs yet :)
 
-If you run into any issues, please feel free to create an Issue on this repository, or join the [MGN Discord](https://discord.com/channels/1116856754920226876/1116861184235278366/1116863371346710529) and DM me on Discord(@sagefantasma) directly!
+If you run into any issues, please feel free to create an Issue on this repository, or join the [MGS MC Cheat Trainers Discord](https://discord.com/invite/XUh58VfqDu) and create a ticket there and we help you as soon as we can!
 ***
 
 # I sincerely hope you enjoy!
